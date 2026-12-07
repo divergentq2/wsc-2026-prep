@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are We There Yet Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <a class="brand" href="#dashboard" aria-label="Dashboard">
+      <span class="brand-sign">WSC<b>26</b></span>
+      <span class="brand-text"><strong>Are We There Yet?</strong><small>Scholar's Cup preparation</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Workspaces"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-controls="side">&#9776;</button>
+      <div class="top-title" id="topTitle"></div>
+      <div class="search" id="searchBox">
+        <label class="sr" for="searchInput">Search the whole platform</label>
+        <input id="searchInput" type="search" placeholder="Search topics, terms, works, questions" autocomplete="off" spellcheck="false">
+        <div class="search-panel" id="searchPanel" hidden></div>
+      </div>
+    </header>
+    <main class="view" id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="data/core.js"></script>
+<script src="data/theory.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/practice.js"></script>
+<script src="js/core.js"></script>
+<script src="js/study.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/compose.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>

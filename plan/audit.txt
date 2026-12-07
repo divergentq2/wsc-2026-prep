@@ -1,0 +1,129 @@
+BUILD 2026-12-05T14:58:30.827Z
+counts: {"sections":15,"topics":103,"topicsExpected":103,"items":537,"questions":1014,"bowl":100,"prompts":26,"motions":33,"guides":24,"words":150555}
+answer distribution A-E: 211 208 205 198 192
+question types: fact=332 concept=260 interpret=196 connect=226
+difficulty: 1=198 2=585 3=231
+
+PROBLEMS (0)
+
+NOTES (0)
+
+PER TOPIC (words / questions)
+1. Introductory Questions
+   s01-journeys-endings              1388 w    6 q
+   s01-journey-vs-destination        1125 w    5 q
+   s01-never-arrived                 1059 w    6 q
+   s01-finishing                     1374 w    6 q
+2. Progress, Not Regress
+   s02-progress-bar                   715 w    6 q
+   s02-indicators-ui                  788 w    5 q
+   s02-placebo                        844 w    6 q
+   s02-waiting-psych                  743 w    6 q
+   s02-nudging                        853 w    6 q
+   s02-loading-games                 1039 w    8 q
+   s02-socioeconomic                 2131 w   14 q
+   s02-progress-idea                 1574 w   10 q
+3. More To Do Than Can Ever Be Listed
+   s03-todo-history                  1309 w    8 q
+   s03-methods                       1810 w   14 q
+   s03-zeigarnik                     1251 w   11 q
+   s03-eco                           1456 w   11 q
+4. The End is Nearish
+   s04-caretaker                     1175 w    7 q
+   s04-lame-duck                     1242 w    8 q
+   s04-succession                     997 w    7 q
+   s04-doomsday-clock                 819 w    8 q
+   s04-doomsday-predictions          1979 w   17 q
+   s04-revelation-art                2246 w   10 q
+   s04-modern-apocalypse-art         2100 w   12 q
+   s04-end-music                     1394 w    7 q
+   s04-tipping-points                1758 w    6 q
+   s04-climate-profit                1305 w    6 q
+5. There's a Draft in Here
+   s05-art-drafts                    2205 w   16 q
+   s05-demos                         1264 w   12 q
+   s05-cut-songs                     1400 w    8 q
+   s05-rehearsal                     1179 w    8 q
+6. We're All in This to Get There
+   s06-late-projects                 2648 w   15 q
+   s06-pm-history                    1349 w   10 q
+   s06-gantt                         1097 w    9 q
+   s06-iron-triangle                 2172 w   19 q
+   s06-pivots                        1182 w    7 q
+   s06-methodologies                 1920 w   11 q
+   s06-taylorism                     1680 w   12 q
+   s06-laws                          1594 w   12 q
+   s06-pareto                         731 w    5 q
+7. Where the Sidewalk Starts
+   s07-sidewalks                     1283 w    8 q
+   s07-moving-sidewalks               883 w    7 q
+   s07-parking                       1096 w    9 q
+   s07-parking-architecture          1245 w    9 q
+   s07-car-homes                     1061 w    6 q
+   s07-grand-park                     789 w    5 q
+8. Monkey See, Monkey Prototype
+   s08-prototyping                   1667 w   13 q
+   s08-rapid                         1517 w    9 q
+   s08-vibe-coding                    803 w    7 q
+   s08-mechanical-turk               1379 w   10 q
+   s08-fake-demos                    1186 w    6 q
+   s08-fake-ai                       1391 w    5 q
+9. The Lovely and the Liminal
+   s09-doorway                       1047 w    7 q
+   s09-backrooms                     1047 w    8 q
+   s09-kant                          1029 w    7 q
+   s09-railway-works                 1772 w   12 q
+   s09-waiting-architecture           935 w    6 q
+   s09-loosely-liminal               1911 w   17 q
+   s09-stuck                         1888 w   19 q
+   s09-ambient                       1246 w   14 q
+10. Going Pains
+   s10-teen-brain                    1755 w   14 q
+   s10-teen-language                  894 w    9 q
+   s10-rites                         1974 w   17 q
+   s10-coming-of-age-works           1913 w   19 q
+   s10-adulting                      1735 w   13 q
+   s10-death-works                   3702 w   30 q
+11. Home and Wandering
+   s11-navigation-tools              1938 w   14 q
+   s11-animal-navigation             2219 w   19 q
+   s11-wayfinding                    1689 w   13 q
+   s11-fog-maps                      1023 w    6 q
+   s11-terminal                      1745 w   10 q
+   s11-st-louis                      1251 w   10 q
+   s11-immigrant-poems               1969 w   12 q
+   s11-migration-art                 2209 w   13 q
+12. Where We're Going, We'll Still Need Them
+   s12-roman-roads                   2165 w   15 q
+   s12-smart-roads                   1733 w   11 q
+   s12-desire-paths                  2523 w   17 q
+   s12-stroads                       1030 w    7 q
+   s12-road-poems                    2867 w   19 q
+   s12-road-trips                    1265 w   10 q
+   s12-route66                       1081 w   11 q
+   s12-road-art                      1810 w   14 q
+   s12-blue-highways                  738 w    6 q
+13. Call of Duty-Free
+   s13-hotels                        1465 w    7 q
+   s13-grand-tour                     960 w    8 q
+   s13-mass-tourism                   937 w    7 q
+   s13-golden-age                    1268 w    9 q
+   s13-niche-tourism                 1056 w    8 q
+   s13-trade-hubs                    2209 w   13 q
+14. Next Year in Futurism
+   s14-almost-there                  2586 w    9 q
+   s14-2028                          1370 w   10 q
+   s14-tesla                          986 w    7 q
+   s14-soon-sentences                1230 w    4 q
+   s14-longevity                     2291 w   11 q
+   s14-retro-future                   893 w    4 q
+   s14-quantum                       1345 w   10 q
+   s14-ai-writing                    1308 w    7 q
+   s14-agi                           1381 w    5 q
+   s14-deep-holes                    1490 w   10 q
+15. Concluding Questions
+   s15-giving-up                     1152 w    5 q
+   s15-zeno                          1195 w    7 q
+   s15-patience                      1147 w    5 q
+   s15-end-of-history                1188 w    7 q
+   s15-endings-fiction               1800 w    8 q

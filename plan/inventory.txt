@@ -1,0 +1,678 @@
+# WSC 2026 "Are We There Yet?" - syllabus inventory
+# Source: https://scholarscup.org/themes/2026/ (fetched 2026-12-04)
+# Format:
+#   @section <id> | <number> | <official section title>
+#   @topic <topic-id> | <our study-unit title> | <assignment>
+#   - <official named item>  [~ <text that must appear in the topic, if different>]
+# Every "-" line is something the official outline names. The build fails the audit
+# if a topic's text does not contain the item (case/diacritics-insensitive).
+
+@section s01 | 1 | Introductory Questions
+@topic s01-journeys-endings | Journeys, endings and the point of no return | A01
+- journey of a thousand miles
+- Frank Sinatra ~ Sinatra
+- My Way
+- The Return of the King
+- point of no return
+- endings that surprise ~ surpris
+@topic s01-journey-vs-destination | The journey, the destination and the in-between | A01
+- Ralph Waldo Emerson ~ Emerson
+- It's not the destination, it's the journey ~ not the destination
+- I Just Can't Wait to Be King ~ Can't Wait to Be King
+- Simba
+- being a teenager as an in-between ~ teenage
+@topic s01-never-arrived | Technologies that were always about to arrive | A01
+- nuclear-powered cars ~ nuclear-powered car
+- food pills ~ food pill
+- 3D televisions ~ 3D television
+@topic s01-finishing | Finishing, tracking progress and knowing when something is ready | A01
+- to-do list
+- unfinished videogames ~ video game
+- university completion ~ universit
+- tracking progress on a group project ~ group project
+- product launch readiness ~ launch
+- diminishing returns
+
+@section s02 | 2 | Progress, Not Regress
+@topic s02-progress-bar | The invention of the progress bar | A02
+- progress bar
+- 1985
+@topic s02-indicators-ui | Other ways software shows it is working | A02
+- indeterminate progress bar
+- splash screen
+- console output
+- skeleton screen
+- throbber
+@topic s02-placebo | Stuck progress bars and placebo buttons | A02
+- placebo button
+- close door ~ door
+- pedestrian crossing
+- stuck progress bars ~ stuck
+@topic s02-waiting-psych | The airport that made passengers walk further | A02
+- baggage claim
+- impatience ~ impatien
+@topic s02-nudging | Progress indicators, nudges and manipulation | A02
+- nudging ~ nudg
+- manipulation
+- surveys and applications ~ survey
+@topic s02-loading-games | Games in the gaps: loading screens and waiting | A02
+- Namco
+- Ridge Racer
+- Galaxian
+- Dinosaur Game ~ Dino
+- table-mounted payment terminals ~ table
+@topic s02-socioeconomic | Measuring a country's progress: nine indicators | A02
+- Gross Domestic Product
+- Gross National Income
+- Gini Coefficient
+- Human Development Index
+- Multidimensional Poverty Index
+- Labor Productivity ~ productivity
+- Happiness Index ~ Happiness
+- Passport Index
+- Big Mac Index
+@topic s02-progress-idea | Is the world getting better? Entropy, justice and the idea of progress | A02
+- Second Law of Thermodynamics
+- Martin Luther King
+- arc of the moral universe
+- history of the idea of progress ~ Mokyr
+- Will Crawford
+
+@section s03 | 3 | More To Do Than Can Ever Be Listed
+@topic s03-todo-history | A history of the to-do list | A03
+- Benjamin Franklin
+- Leonardo da Vinci ~ Leonardo
+@topic s03-methods | Seven ways to organise a to-do list | A03
+- Eisenhower Method ~ Eisenhower
+- 1-2-3 Method ~ 1-2-3
+- Ivy Lee Method ~ Ivy Lee
+- 4-D Method ~ 4-D
+- Eat that Frog ~ Frog
+- Must-Do
+- Bullet Journal
+@topic s03-zeigarnik | The Zeigarnik effect and the done list | A03
+- Zeigarnik Effect ~ Zeigarnik
+- done list
+@topic s03-eco | Umberto Eco and the list as the origin of culture | A03
+- Umberto Eco
+- The list is the origin of culture ~ origin of culture
+- Louvre
+- practical lists ~ practical
+- poetic lists ~ poetic
+
+@section s04 | 4 | The End is Nearish
+@topic s04-caretaker | Caretaker governments | A04
+- caretaker government
+- Supreme Court of Bangladesh ~ Bangladesh
+@topic s04-lame-duck | Term limits and lame ducks | A04
+- Venezuela
+- two four-year terms ~ two
+- lame duck
+- term limits
+@topic s04-succession | Elizabeth I and the problem of naming a successor | A04
+- Queen Elizabeth I ~ Elizabeth I
+- Scottish ambassador
+- inconstancy of the people of England ~ inconstancy
+@topic s04-doomsday-clock | The Doomsday Clock | A04
+- Doomsday Clock
+@topic s04-doomsday-predictions | Failed doomsday predictions | A04
+- Londoners in 1666 ~ 1666
+- The Millerites (1844) ~ Millerite
+- Wodziwob's visions (1869) ~ Wodziwob
+- Halley's Comet Panic (1910) ~ Halley
+- The Jupiter Effect (1974) ~ Jupiter Effect
+- Hon-Ming Chen (1988) ~ Hon-Ming Chen
+- The Y2K bug (2000) ~ Y2K
+- Large Hadron Collider (2008) ~ Large Hadron Collider
+- Mayan Apocalypse (2012) ~ Maya
+- people holding signs ~ sign
+@topic s04-revelation-art | Revelation in Renaissance art | A05
+- Book of Revelation
+- Albrecht Durer, The Four Horsemen of the Apocalypse (1498) ~ Four Horsemen of the Apocalypse
+- Sandro Botticelli, The Mystical Nativity (1500) ~ Mystic
+- Michelangelo, The Last Judgment (1536-1541) ~ Last Judgment
+- Pieter Bruegel the Elder, The Triumph of Death (c. 1562) ~ Triumph of Death
+@topic s04-modern-apocalypse-art | Modern apocalypses in art | A05
+- Thomas Cole, The Course of Empire: Destruction (1836) ~ Course of Empire
+- John Martin, The Great Day of His Wrath (1851-1853) ~ Great Day of His Wrath
+- Otto Dix, World War I prints (1924) ~ Otto Dix
+- Viktor Schreckengost, Apocalypse '42 (1942) ~ Schreckengost
+- Harry Louis Freund, Four Horsemen of the Apocalypse (1946) ~ Freund
+- Saby Menyhei, The Last of Us: Season 1 Concept Art (2025) ~ Menyhei
+- Kevin Sherwood & James McCawley, "Where Are We Going?" (2013) ~ Where Are We Going
+@topic s04-end-music | Soundtracks of the end | A05
+- Olivier Messiaen, Quartet for the End of Time: "Abyss of the Birds" (1940) ~ Abyss of the Birds
+- Black Sabbath, "Electric Funeral" (1970) ~ Electric Funeral
+- REM, "It's the End of the World as We Know It" (1987) ~ End of the World as We Know It
+@topic s04-tipping-points | Reading the warning signs: volatility and tipping points | A05
+- chlorophyll
+- extreme weather
+- flight turbulence ~ turbulence
+- point of no return
+@topic s04-climate-profit | Profiting from a warming world | A05
+- investors profiting from warming ~ investor
+
+@section s05 | 5 | There's a Draft in Here
+@topic s05-art-drafts | Sketches, studies and second versions in painting | A06
+- techniques for moving sketches onto canvas ~ transfer
+- Leonardo da Vinci, Mona Lisa (Louvre) ~ Mona Lisa
+- Mona Lisa (Isleworth) ~ Isleworth
+- Vincent van Gogh, Bedroom in Arles (1888, 1889, 1889) ~ Bedroom in Arles
+- Edvard Munch, Despair (1892) ~ Despair
+- Edvard Munch, The Scream (1893) ~ The Scream
+- Henri Matisse, Dance (I) (1909) ~ Dance (I)
+- Henri Matisse, Dance (II) (1910) ~ Dance (II)
+@topic s05-demos | Song demos: the draft you can hear | A06
+- The Beatles, "Strawberry Fields Forever (Home Demo Sequence)" (1966) ~ Strawberry Fields Forever
+- Lin-Manuel Miranda, "This One's Mine" (2018) ~ This One's Mine
+- Sophia Anne Caruso, "Dead Mom (Demo)" (2019) ~ Dead Mom
+- EJAE, "Golden" (2025) ~ EJAE
+@topic s05-cut-songs | Songs cut from musicals | A06
+- Aladdin, "Count on Me" (1994) ~ Count on Me
+- Pocahontas, "First to Dance" (1995) ~ First to Dance
+- Book of Mormon, "Family Home Evening" (2009) ~ Family Home Evening
+- Dear Evan Hansen, "In the Bedroom Down the Hall" (2017) ~ In the Bedroom Down the Hall
+@topic s05-rehearsal | The psychology and neuroscience of rehearsal | A06
+- rehearsal
+- parts of the brain ~ brain
+
+@section s06 | 6 | We're All in This to Get There
+@topic s06-late-projects | Projects that are famously late | A07
+- La Sagrada Familia ~ Sagrada Fam
+- Nusantara Capital City ~ Nusantara
+- Ryugyong Hotel ~ Ryugyong
+- Wonderland Amusement Park ~ Wonderland
+- Berlin Brandenburg Airport
+- Milan Cathedral
+- Crazy Horse Memorial
+- high speed rail in California ~ California
+- Haunted Chocolatier
+@topic s06-pm-history | Project management before it had a name | A07
+- Egyptian pyramids ~ pyramid
+- China's wall ~ Great Wall
+- Roman roads
+- medieval cathedrals ~ cathedral
+- megaprojects ~ megaproject
+@topic s06-gantt | The Gantt chart | A07
+- Gantt chart
+- Hoover Dam
+- Soviet Union
+@topic s06-iron-triangle | The Iron Triangle and the planner's toolkit | A07
+- Iron Triangle
+- Kanban
+- Harmonogram
+- Dependencies ~ dependenc
+- Risk Register
+- Stakhanovite Movement ~ Stakhanov
+- Critical Path Method
+- Program Evaluation and Review Technique
+@topic s06-pivots | From rigid plans to fast pivots | A08
+- YouTube
+- Netflix
+- Amazon
+- Slack
+@topic s06-methodologies | Ways of organising work: Waterfall to DevOps | A08
+- Waterfall method ~ Waterfall
+- Command-Control ~ Command
+- Toyota Production System
+- Chaos Engineering
+- Agile Manifesto
+- Six Sigma
+- Sashimi Model ~ Sashimi
+- The Three Ways
+- The Phoenix Project
+@topic s06-taylorism | Scientific management and its descendants | A08
+- Frederick Taylor ~ Taylor
+- Principles of Scientific Management
+- one best way
+- Taylorism and the Four Principles ~ four principles
+- Max Weber's Bureaucracy ~ Weber
+- Ford Assembly Line ~ assembly line
+- Total Quality Management
+- remote work monitoring ~ monitoring
+@topic s06-laws | Eight laws of human effort | A08
+- The Hawthorne Effect ~ Hawthorne
+- Hofstadter's Law ~ Hofstadter
+- the 90-90 Rule ~ 90-90
+- Conway's Law ~ Conway
+- Putt's Law ~ Putt
+- Illich's Law ~ Illich
+- Laborit's Law ~ Laborit
+- Brooks' Law ~ Brooks
+@topic s06-pareto | The Pareto principle | A08
+- pareto principle
+- 80%
+
+@section s07 | 7 | Where the Sidewalk Starts
+@topic s07-sidewalks | A history of the sidewalk | A09
+- Dubai
+- New York
+- first modern sidewalks ~ modern sidewalk
+@topic s07-moving-sidewalks | Moving sidewalks | A09
+- The Jetsons ~ Jetsons
+- moving sidewalks ~ moving sidewalk
+@topic s07-parking | Parking and the city | A09
+- history of parking ~ parking
+- a billion parking spots ~ billion
+- right to free parking ~ free parking
+@topic s07-parking-architecture | When car parks become architecture | A09
+- Temple Street Parking Garage ~ Temple Street
+- Lego Parking House, Billund ~ Billund
+- Parc des Celestins, Lyon ~ Celestins
+- Michigan Theater, Detroit ~ Michigan Theat
+- Garagenatelier Car Park, Herdern ~ Garagenatelier
+- 9th Avenue Parkade, Calgary ~ 9th Avenue Parkade
+@topic s07-car-homes | Houses built around cars | A09
+- snout houses ~ snout house
+- Frank Lloyd Wright
+- Robie House
+@topic s07-grand-park | Los Angeles turns parking into a park | A09
+- Los Angeles
+- Grand Park
+
+@section s08 | 8 | Monkey See, Monkey Prototype
+@topic s08-prototyping | The prototyping cycle and its vocabulary | A10
+- early prototypes of gadgets ~ prototype
+- iPhone prototype ~ iPhone
+- sketches ~ sketch
+- storyboarding ~ storyboard
+- paper prototypes ~ paper prototyp
+- low vs. high fidelity ~ fidelity
+- wireframing ~ wirefram
+- mockup
+- proof of concept
+- user testing
+- minimum viable product
+- minimum marketable feature
+@topic s08-rapid | Rapid prototyping, makerspaces and who gets to invent | A10
+- 3D printed mockups ~ 3D print
+- Shenzhen
+- Baja California
+- makerspaces ~ makerspace
+- Thomas Edison ~ Edison
+- Sarah Boone
+- rapid prototyping
+@topic s08-vibe-coding | Vibe coding | A10
+- vibe coding
+@topic s08-mechanical-turk | The Mechanical Turk and Wizard of Oz testing | A10
+- Mechanical Turk
+- 1770
+- Benjamin Franklin
+- Edgar Allan Poe
+- Wizard of Oz
+@topic s08-fake-demos | Faked technology demonstrations | A10
+- Elon Musk
+- humanoid robot
+- fake tech demos ~ demo
+@topic s08-fake-ai | Humans behind the "AI": fake it till you make it | A10
+- Just Walk Out
+- Fireflies.ai ~ Fireflies
+- fake it 'til you make it ~ fake it
+
+@section s09 | 9 | The Lovely and the Liminal
+@topic s09-doorway | The doorway effect and liminality | A11
+- doorway effect
+- liminality ~ liminal
+@topic s09-backrooms | The Backrooms and liminal-space games | A11
+- The Backrooms (2022) ~ Backrooms
+- the video game it helped inspire (Pools) ~ Pools
+- Galactic Cafe, The Stanley Parable (2013) ~ Stanley Parable
+@topic s09-kant | Kant on beauty | A11
+- Immanuel Kant ~ Kant
+@topic s09-railway-works | Stations and trains: shared liminal spaces in art | A11
+- J.M.W. Turner, Rain, Steam, and Speed (1844) ~ Rain, Steam
+- William Powell Frith, The Railway Station (1862) ~ The Railway Station
+- Tsukioka Yoshitoshi, Picture of the Railroad at Takanawa (1871) ~ Takanawa
+- Claude Monet, Gare Saint-Lazare (1877) ~ Saint-Lazare
+- Yilan Folk Song, "Drip, Drip, Drip" (c. 1924) ~ Yilan
+- Steve McCurry, Train Station, Agra, 1983 ~ McCurry
+- Richard Artschwager, Six in Four (2015) ~ Artschwager
+@topic s09-waiting-architecture | The architecture of waiting | A11
+- architecture of waiting ~ non-place
+- waiting rooms ~ waiting room
+@topic s09-loosely-liminal | Seven works: liminal, or just called liminal? | A12
+- Paul Gauguin, Where Do We Come From? What Are We? Where Are We Going? (1897-98) ~ Where Do We Come From
+- Rene Magritte, The Treachery of Images (1929) ~ Treachery of Images
+- Salvador Dali, The Persistence of Memory (1931) ~ Persistence of Memory
+- Andrew Wyeth, Christina's World (1948) ~ Christina's World
+- M. C. Escher, Ascending and Descending (1960) ~ Ascending and Descending
+- Gregory Crewdson, Beneath the Roses (2004) ~ Beneath the Roses
+- Camille Seaman, The Distant is Imminent (2020) ~ Distant is Imminent
+@topic s09-stuck | Stuck in between: five works about waiting | A12
+- Samuel Beckett, Waiting for Godot (1953) ~ Waiting for Godot
+- Pablo Neruda, "Keeping Still" (1958) ~ Keeping Still
+- Philippe Orreindy, I'll Wait for the Next One... (2002) ~ Wait for the Next One
+- Marcel Ayme, "The Man Who Could Walk through Walls" (1941) ~ Walk through Walls
+- Amor Towles, A Gentleman in Moscow ~ Gentleman in Moscow
+@topic s09-ambient | Ambient music | A12
+- Brian Eno, Ambient 1: Music for Airports (1979) ~ Music for Airports
+- Hiroshi Yoshimura, Music for Nine Postcards (1982) ~ Nine Postcards
+- Max Richter, Sleep (2015) ~ Richter
+
+@section s10 | 10 | Going Pains
+@topic s10-teen-brain | The adolescent brain and the invention of the teenager | A13
+- Britney Spears
+- frontal lobes ~ frontal
+- history of teenagers ~ teenager
+- adolescence in animals ~ animal
+- prefrontal cortex
+- neural pruning ~ pruning
+- risk-taking
+- neophilia
+- differentiation
+@topic s10-teen-language | What languages call the in-between years | A13
+- Latin origin of "adolescent" ~ adolescere
+- the English "teen" ~ -teen
+- diez y seis ~ diecis
+@topic s10-rites | Rites of passage | A13
+- Sweet sixteens ~ Sweet sixteen
+- Fiesta de Quinceanera ~ Quincea
+- Vision quests ~ Vision quest
+- Guan Li
+- Seijin no Hi
+- Bar and Bat Mitzvahs ~ Bat Mitzvah
+- Walkabout
+- Khatam al-Quran ~ Khatam
+- debuts ~ debut
+- high school graduation ~ graduation
+- driver's license
+- first paycheck
+- national service
+- voting
+- moving out
+@topic s10-coming-of-age-works | Seven works on becoming an adult | A13
+- Gwendolyn Brooks, "We Real Cool" (1963) ~ We Real Cool
+- Virginia Driving Hawk Sneve, "The Medicine Bag" (1975) ~ Medicine Bag
+- Carol Ann Duffy, "In Mrs. Tilscher's Class" (1990) ~ Tilscher
+- Joss Whedon, "Where Do We Go From Here?" (2001) ~ Where Do We Go From Here
+- Karen Russell, "St. Lucy's Home for Girls Raised by Wolves" (2006) ~ Raised by Wolves
+- Ruth B, "Lost Boy" (2015) ~ Lost Boy
+- Major Jackson, "Let Me Begin Again" (2021) ~ Let Me Begin Again
+@topic s10-adulting | Millennials and "adulting" | A14
+- Millennials ~ Millennial
+- adulting
+- side parts ~ side part
+- skinny jeans
+@topic s10-death-works | Nine works on the last threshold | A14
+- Rumi, "A stone I died" (c. 13th century) ~ A stone I died
+- John Donne, "Death Be not Proud" (1633) ~ Death Be not Proud
+- Alfred Lord Tennyson, "Ulysses" (1842) ~ Ulysses
+- Emily Dickinson, "Because I could not stop for Death" (1890) ~ Because I could not stop for Death
+- Rabindranath Tagore, "Gitanjali 95" (1913) ~ Gitanjali
+- Dmitri Shostakovich, 15th Symphony: Fourth Movement (1972) ~ Shostakovich
+- Thich Nhat Hanh, "Please Call Me by My True Names" (1976) ~ Please Call Me by My True Names
+- David Berman, "A Letter from Isaac Asimov to his Wife Janet, Written on His Deathbed" (1999) ~ David Berman
+- Linkin Park, "In the End" (2000) ~ In the End
+
+@section s11 | 11 | Home and Wandering
+@topic s11-navigation-tools | The compass and the instruments of exploration | A15
+- compass
+- caravels ~ caravel
+- galleons ~ galleon
+- smallpox
+- astrolabe
+- sextant
+- log tables and ephemerides ~ ephemeri
+- magnetic compass
+- the log and line ~ log and line
+- chronometer
+- latitude and longitude ~ longitude
+@topic s11-animal-navigation | How animals find their way | A15
+- Monarch butterfly ~ monarch
+- humpback whale
+- magnetoreception
+- cryptochromes ~ cryptochrome
+- olfactory navigation ~ olfactory
+- echolocation
+- zugunruhe
+- constant frequency
+- frequency modulation
+- sunlight polarization ~ polariz
+- spatial memory
+- indigo bunting
+- dung beetle
+- honeybees ~ honeybee
+- homing pigeons ~ pigeon
+- sea turtles ~ sea turtle
+- desert ants ~ desert ant
+@topic s11-wayfinding | Wayfinding without instruments: Polynesian, Inuit and Viking | A15
+- Moana
+- Polynesian wayfinding ~ Polynesian
+- star compass
+- ocean swells ~ swell
+- animal sightings ~ bird
+- Inuit navigation ~ Inuit
+- Vikings ~ Viking
+@topic s11-fog-maps | The fog of the unexplored map | A15
+- Zelda
+- Yakuza
+- Columbus
+- Fog of World
+@topic s11-terminal | Living in the airport: The Terminal and its real stories | A16
+- The Terminal (2004) ~ The Terminal
+- Mehran Karimi Nasseri ~ Mehran Karimi Nasser
+- Steven Spielberg ~ Spielberg
+- recent airport-dwellers ~ airport
+- Edward Snowden ~ Snowden
+@topic s11-st-louis | The St. Louis and the refusal of refugees | A16
+- St. Louis
+- 1939
+- United States, Canada and Cuba ~ Cuba
+- European reluctance to accept refugees ~ Europe
+@topic s11-immigrant-poems | Five immigrant poems | A16
+- Emma Lazarus, "The New Colossus" (1883) ~ New Colossus
+- Adrienne Rich, "Prospective Immigrants Please Note" (1963) ~ Prospective Immigrants Please Note
+- Marilyn Chin, "We Are Americans Now, We Live in the Tundra" (1987) ~ We Live in the Tundra
+- Adrian Castro, "The Sound of One Immigrant Clapping" (2005) ~ One Immigrant Clapping
+- Richard Blanco, "Mother Country" (2019) ~ Mother Country
+@topic s11-migration-art | Migration in art and music | A16
+- Frida Kahlo, The Bus (1929) ~ The Bus
+- Jacob Lawrence, Migration (1941) ~ Jacob Lawrence
+- Led Zeppelin, "Immigrant Song" (1970) ~ Immigrant Song
+- Fiddler on the Roof, "Far From the Home I Love" (1971) ~ Far From the Home I Love
+- Genesis, "Illegal Alien" (1983) ~ Illegal Alien
+- Brendan Graham, "Isle of Hope, Isle of Tears" (1995) ~ Isle of Hope
+- Kovi Konowiecki, Borderlands (2016) ~ Konowiecki
+- Los Tigres del Norte, "Somos Mas Americanos" (2013) ~ Tigres del Norte
+
+@section s12 | 12 | Where We're Going, We'll Still Need Them
+@topic s12-roman-roads | Roman roads and the vocabulary of old roads | A17
+- All roads lead to Rome
+- Roman roads ~ Roman road
+- famous roads today and ancient ~ Silk
+- macadam
+- pavement
+- asphalt
+- corduroy road
+- gallery road
+- holloway
+- ridgeway
+- milestones ~ milestone
+- trackway
+@topic s12-smart-roads | Roads that do more than lie there | A17
+- solar roadways ~ solar road
+- piezoelectric materials ~ piezoelectric
+- inductive charging
+- DSRC
+- self-healing asphalt
+- modular pavement
+- permeable pavement
+@topic s12-desire-paths | Desire paths, slime moulds and the mathematics of routes | A17
+- desire paths ~ desire path
+- slime molds ~ slime mo
+- Traveling salesman problem ~ salesman
+- vector-based navigation ~ vector
+- explore-exploit problem ~ explore
+- Route elasticity ~ elasticity
+- Braess's Paradox ~ Braess
+- dead reckoning
+- the Steiner Tree Problem ~ Steiner
+@topic s12-stroads | Stroads | A17
+- stroads ~ stroad
+@topic s12-road-poems | The road as an inner landscape: nine poems | A18
+- Bilbo
+- The Fellowship of the Ring ~ Fellowship of the Ring
+- Du Fu, "Travelling Again" (761 CE) ~ Du Fu
+- William Shakespeare, "Sonnet 50" (1609) ~ Sonnet 50
+- John Masefield, "Sea Fever" (1902) ~ Sea Fever
+- Carl Sandburg, "Window" (1914) ~ Sandburg
+- Robert Frost, "The Road Not Taken" (1915) ~ Road Not Taken
+- William Butler Yeats, "Sailing to Byzantium" (1927) ~ Sailing to Byzantium
+- Rustu Onur, "The Journey" (c. early 20th century) ~ Onur
+- Czeslaw Milosz, "This Only" (1988) ~ This Only
+- Rita Dove, "Vacation" (1994) ~ Rita Dove
+@topic s12-road-trips | First drives and longest rides | A18
+- the first long-distance car journey (Bertha Benz) ~ Bertha Benz
+- the American road trip ~ road trip
+- London to Calcutta bus service ~ Calcutta
+- Transoceanica from Brazil to Peru ~ Transoce
+@topic s12-route66 | Route 66 and the motel | A18
+- Route 66
+- the Mother Road ~ Mother Road
+- Main Street of America
+- Federal Highway Administration
+- the world's first motel ~ first motel
+- history of motels ~ motel
+@topic s12-road-art | The road in art and song | A18
+- Nat Cole, "Get Your Kicks on Route 66" (1946) ~ Get Your Kicks
+- Edward Hopper, Western Motel (1957) ~ Western Motel
+- Edward Ruscha, Standard Station (1966) ~ Standard Station
+- Willie Nelson, "On the Road Again" (1980) ~ On the Road Again
+- David Hockney, Pearblossom Highway (1985) ~ Pearblossom
+- Tom Cochrane, "Life is a Highway" (1991) ~ Life is a Highway
+- Bic Runga, "Drive" (1996) ~ Bic Runga
+- Norah Jones, "Come Away with Me" (2002) ~ Come Away with Me
+@topic s12-blue-highways | Blue Highways | A18
+- William Least Heat-Moon ~ Heat-Moon
+- Blue Highways (1982) ~ Blue Highways
+- Beware thoughts that come in the night ~ thoughts that come in the night
+
+@section s13 | 13 | Call of Duty-Free
+@topic s13-hotels | Inns, post houses and the oldest hotel | A19
+- history of inns and hotels ~ inn
+- the oldest hotel ~ oldest hotel
+- post houses ~ post house
+@topic s13-grand-tour | The Grand Tour | A19
+- Grand Tour
+- a typical grand tourist itinerary ~ itinerary
+@topic s13-mass-tourism | Railways, liners, jets: tourism for the masses | A19
+- railway
+- ocean liner
+- passenger jet ~ jet
+@topic s13-golden-age | The "Golden Age of Travel" and badly behaved tourists | A19
+- Golden Age of Travel ~ Golden Age
+- American politicians' nostalgia ~ Duffy
+- tourist misbehavior ~ misbehav
+- Jet2 Holiday ~ Jet2
+- social media
+@topic s13-niche-tourism | Nine kinds of niche tourism | A19
+- heritage tourism
+- ecotourism
+- gastrotourism ~ gastro
+- agritourism
+- monastic retreats ~ monastic
+- voluntourism
+- edutourism
+- wellness retreats ~ wellness
+- dark tourism
+@topic s13-trade-hubs | Trade hubs: where goods stop on the way | A19
+- entrepots ~ entrepot
+- waystations ~ waystation
+- free-trade zones ~ free-trade zone
+- transshipment
+- caravanserai
+- Silk Road
+- Piraeus
+- Tyrus ~ Tyre
+- Lothal
+- Carthage
+- Shimoda & Hakodate ~ Hakodate
+- Malacca
+- Istanbul
+- Chicago
+- Hong Kong
+- Amazon Prime truck ~ Amazon
+
+@section s14 | 14 | Next Year in Futurism
+@topic s14-almost-there | Technologies stuck at "almost there" | A20
+- Neil Armstrong
+- Science has not yet mastered prophecy ~ mastered prophecy
+- fusion power ~ fusion
+- cure for cancer ~ cancer
+- graphene
+- flying cars ~ flying car
+- virtual reality
+- nanotechnology
+- space elevator
+- food pills ~ food pill
+- artificial general intelligence
+@topic s14-2028 | Predictions for 2028, made in 2018 | A20
+- 2028
+- 2018
+@topic s14-tesla | Tesla, wireless and Wardenclyffe | A20
+- Nikola Tesla
+- 1904
+- Wardenclyffe Tower ~ Wardenclyffe
+@topic s14-soon-sentences | Three sentences that said "soon" | A20
+- "for one man to be heard by every human being on Earth" (1925) ~ 1925
+- "to launch a satellite that makes its own solar array in orbit" (2019) ~ solar array
+- "for humans to live a thousand years or more" (2025) ~ thousand years
+@topic s14-longevity | The science and politics of living longer | A20
+- presidents of China and Russia ~ Putin
+- organ transplants ~ organ transplant
+- organoids ~ organoid
+- bioprinting
+- plasma transfusion
+- senotherapeutics ~ senotherapeutic
+- cellular reprogramming
+- cellular rejuvenation
+- telomere extension ~ telomere
+- caloric restriction
+- digital immortality
+- cryonics
+@topic s14-retro-future | Yesterday's tomorrows | A20
+- past predictions ~ predict
+- an Olympics on the moon in the year 2020 ~ Olympics
+@topic s14-quantum | Quantum supremacy and Q-Day | A20
+- quantum supremacy
+- Google
+- Q-Day
+@topic s14-ai-writing | The tells of AI-generated text | A20
+- em dashes ~ em dash
+- negative parallel structures ~ parallel
+- Wikipedia's signs of AI writing ~ Wikipedia
+- deliberate traps ~ trap
+@topic s14-agi | Neural networks and AGI | A20
+- neural networks ~ neural network
+- artificial general intelligence
+@topic s14-deep-holes | Because it's there: digging to the mantle | A20
+- George Mallory ~ Mallory
+- Because it's there
+- Mt. Everest ~ Everest
+- Cold War drilling ~ Mohole
+- Kola Superdeep Borehole ~ Kola
+- 1992
+
+@section s15 | 15 | Concluding Questions
+@topic s15-giving-up | Knowing when to give up: the sunk cost fallacy | A01
+- sunk cost fallacy ~ sunk cost
+- knowing how long a journey will take ~ how long
+@topic s15-zeno | Zeno's paradoxes | A01
+- Zeno
+- dichotomy paradox ~ dichotomy
+- Greenland
+@topic s15-patience | Impatience and the psychology of patience | A01
+- impatience ~ impatien
+- psychology of patience ~ patience
+@topic s15-end-of-history | The war to end all wars and the end of history | A01
+- The War to End All Wars ~ war to end all wars
+- World War I
+- Francis Fukuyama ~ Fukuyama
+- The End of History
+@topic s15-endings-fiction | Endings that refuse to end | A01
+- I choose to believe
+- Stargate Universe
+- The Sopranos ~ Sopranos
+- Life of Pi
+- Deckard
+- epilogues that should have been skipped (Harry Potter) ~ Harry Potter
